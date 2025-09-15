@@ -1,0 +1,1 @@
+print('This is a demo file for Assignment0 project in COMP 576')
